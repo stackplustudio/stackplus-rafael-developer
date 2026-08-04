@@ -84,7 +84,7 @@ export function Footer() {
 
         <div className="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-slate-400">
-            © {new Date().getFullYear()} Budi Cahyono. All rights reserved.
+            © {new Date().getFullYear()} Rafael Tambunan. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs text-slate-400">
             <Link href="#" className="hover:text-slate-600">Privacy Policy</Link>

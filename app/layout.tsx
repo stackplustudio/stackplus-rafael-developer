@@ -13,11 +13,11 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 // Metadata yang super SEO-friendly dan profesional
 // HAPUS bagian 'icons' karena Next.js akan otomatis membaca file 'icon.png' di folder 'app'
 export const metadata: Metadata = {
-  title: "Budi Cahyono | Full-Stack Developer & AI Engineer",
+  title: "Rafael Tambunan | AI Engineer",
   description:
-    "Portfolio of Budi Cahyono, a Full Stack Developer and AI Engineer. Specializing in building scalable, production-grade web applications with seamless Generative AI integration, RAG pipelines, and Agentic workflows.",
+    "Portfolio of Arief, a Software Engineer at StackPlus Studio. Specializing in building scalable software solutions, developing reliable applications, writing clean code, and implementing modern engineering practices.",
   generator: "v0.app",
-}
+};
 
 export default function RootLayout({
   children,
