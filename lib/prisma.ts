@@ -4,7 +4,7 @@ import { PrismaPg } from '@prisma/adapter-pg'
 
 const prismaClientSingleton = () => {
   // Menggunakan driver asli PG untuk koneksi yang stabil
-  const connectionString = "postgresql://neondb_owner:npg_j6lHLyREk1ZW@ep-holy-wave-azlucile-pooler.c-3.ap-southeast-1.aws.neon.tech/neondb?sslmode=require"
+  const connectionString = process.env.DATABASE_URL
   
   const pool = new Pool({ connectionString })
   const adapter = new PrismaPg(pool)
